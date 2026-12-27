@@ -1,0 +1,14 @@
+.ny-card { display: grid; gap: 20px; }
+.ny-page { container-type: inline-size; position: relative; overflow: hidden; aspect-ratio: 210 / 148; text-align: center; font-family: 'Playfair Display', serif; }
+.ny-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ny-front, .ny-inside { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; }
+.ny-front { padding-top: 14cqw; }
+.ny-title { font-size: 7.5cqw; font-style: italic; }
+.ny-year { font-size: 23cqw; font-weight: 800; line-height: 1.05; color: #ffd97a; text-shadow: 0 0 3cqw #ffb830; }
+.ny-sub { font-size: 3cqw; }
+.ny-inside { justify-content: center; padding: 16cqw 14cqw 8cqw; }
+.ny-to { font-size: 4.3cqw; font-weight: 700; color: #ffd97a; overflow-wrap: anywhere; }
+.ny-message { font-size: 3.3cqw; line-height: 1.6; margin: 2.5cqw 0; max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ny-message.long { font-size: 2.4cqw; }
+.ny-with { font-size: 2.6cqw; font-style: italic; }
+.ny-from { font-size: 4.3cqw; font-weight: 700; color: #ffd97a; overflow-wrap: anywhere; }

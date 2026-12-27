@@ -1,0 +1,1200 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #252033;
+  background: #faf9fc;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-decoration: none;
+}
+
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* NAVBAR */
+
+.navbar {
+  height: 78px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #eeeaf3;
+}
+
+.logo, .footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 800;
+  color: #252033;
+}
+
+.logo span, .footer-logo span {
+  color: #a276d4;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #635c70;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #9b65ce;
+}
+
+.nav-button, .primary-button {
+  background: #8d59c0;
+  color: white;
+  padding: 13px 23px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 510px;
+  padding: 85px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  color: white;
+  background:
+    radial-gradient(circle at 85% 20%, #77509c 0, transparent 35%),
+    linear-gradient(120deg, #171126, #35204f 65%, #59356e);
+}
+
+.hero-content {
+  max-width: 620px;
+}
+
+.hero-tag {
+  color: #f2d38a;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5.5vw, 68px);
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: #e8c783;
+}
+
+.hero p {
+  color: #ded5e8;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 490px;
+  margin-bottom: 30px;
+}
+
+.primary-button {
+  display: inline-block;
+  background: #e6c17b;
+  color: #29203b;
+}
+
+.hero-note {
+  color: #c8b8d7;
+  font-size: 12px;
+  margin-top: 27px;
+}
+
+.hero-decoration {
+  width: 300px;
+  height: 300px;
+  flex-shrink: 0;
+  border: 1px solid #bca1d4;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 70px #a77bd255, inset 0 0 50px #a77bd222;
+}
+
+.hero-year {
+  font-family: 'Playfair Display', serif;
+  font-size: 76px;
+  color: #f3d18b;
+  font-weight: 800;
+}
+
+.hero-message {
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* SECTION HEADINGS */
+
+.gallery-section, .editor-section {
+  padding: 85px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading > span {
+  color: #9a67c5;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 4vw, 39px);
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: #81798b;
+  font-size: 14px;
+}
+
+/* CARD GALLERY */
+
+.card-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.template-card {
+  padding: 10px;
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 15px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.25s;
+  min-width: 0;
+}
+
+.template-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #31234415;
+}
+
+.template-card.selected {
+  border-color: #a26bce;
+  box-shadow: 0 8px 25px #9b65ce22;
+}
+
+.template-art {
+  min-height: 200px;
+  border-radius: 9px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.template-art strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+}
+
+.template-sparkle {
+  font-size: 21px;
+}
+
+.template-small, .template-bottom {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.template-info {
+  padding: 13px 5px 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.template-info h3 {
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.template-info p {
+  font-size: 11px;
+  color: #898293;
+  margin: 0;
+}
+
+.select-icon {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f2edf7;
+  color: #8c5ab9;
+  font-weight: bold;
+}
+
+/* FOUR CARD THEMES */
+
+.theme-gold {
+  background: linear-gradient(140deg, #100f12, #302316, #111013);
+  color: #f4d48a;
+}
+
+.theme-blue {
+  background: linear-gradient(140deg, #071b42, #12508a, #071b42);
+  color: #d8edff;
+}
+
+.theme-purple {
+  background: linear-gradient(140deg, #251038, #693a83, #241032);
+  color: #f4d9ff;
+}
+
+.theme-green {
+  background: linear-gradient(140deg, #062f27, #16704e, #07392e);
+  color: #d4f4bd;
+}
+
+/* EDITOR */
+
+.editor-section {
+  background: #f3eff7;
+}
+
+.editor-layout {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.editor-form, .preview-container {
+  background: white;
+  padding: 28px;
+  border-radius: 17px;
+  box-shadow: 0 8px 30px #3223440c;
+  min-width: 0;
+}
+
+.editor-form h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin: 0 0 25px;
+}
+
+.editor-form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 18px 0 8px;
+}
+
+.editor-form input, .editor-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #e7e0ed;
+  border-radius: 9px;
+  outline: none;
+  color: #30283a;
+  background: #fcfbfd;
+  resize: vertical;
+}
+
+.editor-form input:focus, .editor-form textarea:focus {
+  border-color: #a276d4;
+  box-shadow: 0 0 0 3px #a276d420;
+}
+
+.character-count {
+  text-align: right;
+  color: #958b9e;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.download-button {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 9px;
+  background: #8c59bb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 23px;
+  transition: 0.2s;
+}
+
+.download-button:hover {
+  background: #70419d;
+}
+
+.download-button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.editor-tip, .preview-hint {
+  color: #91889a;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.error-message {
+  color: #b42318;
+  font-size: 13px;
+}
+
+/* LIVE PREVIEW */
+
+.preview-heading {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.live-indicator {
+  color: #269d68;
+}
+
+.greeting-preview {
+  width: 100%;
+  min-height: 380px;
+  aspect-ratio: 1.414 / 1;
+  padding: 28px 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 7px double currentColor;
+  outline: 1px solid currentColor;
+  outline-offset: -13px;
+  overflow-wrap: anywhere;
+}
+
+.preview-decoration {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.preview-eyebrow, .preview-footer {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.greeting-preview h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(25px, 3vw, 39px);
+  margin: 16px 0 0;
+}
+
+.preview-year {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 6vw, 75px);
+  line-height: 1;
+  font-weight: 800;
+}
+
+.preview-divider {
+  margin: 15px 0;
+}
+
+.preview-to {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.preview-message {
+  max-width: 440px;
+  font-size: 12px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  margin: 0;
+}
+
+.preview-from {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  margin-top: 17px;
+}
+
+.preview-from strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+}
+
+.preview-footer {
+  margin-top: 20px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 45px 20px;
+  background: #1c1528;
+  color: #c9bfd5;
+  text-align: center;
+}
+
+.footer-logo {
+  color: white;
+}
+
+.footer p {
+  font-size: 13px;
+  margin: 15px 0;
+}
+
+.footer > span {
+  font-size: 11px;
+  color: #8f849d;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .card-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .editor-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 70px 7%;
+  }
+
+  .hero-decoration {
+    width: 220px;
+    height: 220px;
+  }
+
+  .hero-year {
+    font-size: 55px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 5%;
+    height: 68px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-button {
+    padding: 10px 14px;
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 470px;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    padding: 60px 6%;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .hero-decoration {
+    width: 155px;
+    height: 155px;
+  }
+
+  .hero-year {
+    font-size: 43px;
+  }
+
+  .hero-message {
+    font-size: 10px;
+  }
+
+  .gallery-section, .editor-section {
+    padding: 60px 5%;
+  }
+
+  .card-gallery {
+    gap: 10px;
+  }
+
+  .template-art {
+    min-height: 145px;
+  }
+
+  .template-art strong {
+    font-size: 35px;
+  }
+
+  .template-info h3 {
+    font-size: 12px;
+  }
+
+  .template-info p {
+    font-size: 10px;
+  }
+
+  .editor-form, .preview-container {
+    padding: 18px;
+  }
+
+  .greeting-preview {
+    min-height: 280px;
+    padding: 20px;
+  }
+
+  .preview-message {
+    font-size: 10px;
+  }
+
+  .preview-footer {
+    font-size: 7px;
+  }
+}
+
+/* =====================================
+   PREMIUM GREETING CARD DESIGN UPGRADE
+===================================== */
+
+.template-card {
+  padding: 12px;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(35, 20, 50, 0.08);
+  transition: all 0.35s ease;
+}
+
+.template-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(35, 20, 50, 0.16);
+}
+
+.template-card.selected {
+  border: 2px solid #c49a55;
+  box-shadow: 0 12px 35px rgba(196, 154, 85, 0.2);
+}
+
+.template-art {
+  min-height: 225px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 10px;
+  border: 1px solid currentColor;
+  outline: 1px solid currentColor;
+  outline-offset: -8px;
+}
+
+.template-art::before {
+  content: "✦";
+  position: absolute;
+  top: 18px;
+  left: 22px;
+  font-size: 22px;
+  opacity: 0.7;
+}
+
+.template-art::after {
+  content: "✧";
+  position: absolute;
+  bottom: 20px;
+  right: 25px;
+  font-size: 27px;
+  opacity: 0.8;
+}
+
+.template-art strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 65px;
+  letter-spacing: 5px;
+  text-shadow: 0 4px 18px rgba(255, 220, 140, 0.25);
+}
+
+.template-sparkle {
+  letter-spacing: 9px;
+  font-size: 24px;
+}
+
+.template-small {
+  letter-spacing: 4px;
+  font-size: 9px;
+}
+
+.template-bottom {
+  letter-spacing: 2px;
+  font-size: 8px;
+}
+
+/* GOLDEN ELEGANCE */
+
+.theme-gold {
+  background:
+    radial-gradient(ellipse at 50% 30%, #63491e 0%, transparent 55%),
+    linear-gradient(135deg, #090909, #302213, #090909);
+  color: #f7d88d;
+}
+
+.theme-gold .template-art {
+  background:
+    radial-gradient(circle at 20% 20%, #d3a84a22, transparent 35%),
+    linear-gradient(135deg, #17120b, #352713, #100d09);
+}
+
+/* MIDNIGHT BLUE */
+
+.theme-blue {
+  background:
+    radial-gradient(circle at 50% 20%, #2873b8 0%, transparent 55%),
+    linear-gradient(135deg, #06132e, #103d73, #06132e);
+  color: #d9efff;
+}
+
+.theme-blue .template-art {
+  background:
+    radial-gradient(circle at 80% 20%, #80caff33, transparent 35%),
+    linear-gradient(135deg, #07142f, #154779, #07142f);
+}
+
+/* ROYAL PURPLE */
+
+.theme-purple {
+  background:
+    radial-gradient(ellipse at 50% 30%, #9a60a8 0%, transparent 55%),
+    linear-gradient(135deg, #1c0b30, #552e6f, #1c0b30);
+  color: #f7dfff;
+}
+
+.theme-purple .template-art {
+  background:
+    radial-gradient(circle at 50% 30%, #dca9ff33, transparent 45%),
+    linear-gradient(135deg, #241035, #633d77, #251033);
+}
+
+/* EMERALD WISHES */
+
+.theme-green {
+  background:
+    radial-gradient(ellipse at 50% 25%, #31875e 0%, transparent 55%),
+    linear-gradient(135deg, #03241c, #12583f, #03241c);
+  color: #e0f5b9;
+}
+
+.theme-green .template-art {
+  background:
+    radial-gradient(circle at 50% 30%, #c4e69b22, transparent 45%),
+    linear-gradient(135deg, #073126, #176248, #073126);
+}
+
+/* =====================================
+   PREMIUM LIVE GREETING CARD
+===================================== */
+
+.greeting-preview {
+  position: relative;
+  isolation: isolate;
+  min-height: 430px;
+  aspect-ratio: 1.414 / 1;
+  padding: 35px 40px;
+  overflow: hidden;
+  border: 1px solid currentColor;
+  outline: 2px solid currentColor;
+  outline-offset: -12px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.greeting-preview::before {
+  content: "✦";
+  position: absolute;
+  top: 25px;
+  left: 27px;
+  font-size: 25px;
+  opacity: 0.75;
+}
+
+.greeting-preview::after {
+  content: "✧";
+  position: absolute;
+  bottom: 25px;
+  right: 27px;
+  font-size: 30px;
+  opacity: 0.75;
+}
+
+.greeting-preview.theme-gold {
+  background:
+    radial-gradient(ellipse at 50% 35%, #71501e 0%, transparent 65%),
+    linear-gradient(135deg, #100d09, #392b19, #100d09);
+  color: #f4d48a;
+}
+
+.greeting-preview.theme-blue {
+  background:
+    radial-gradient(ellipse at 50% 30%, #2468a6 0%, transparent 65%),
+    linear-gradient(135deg, #07142e, #133f70, #07142e);
+  color: #e0f1ff;
+}
+
+.greeting-preview.theme-purple {
+  background:
+    radial-gradient(ellipse at 50% 30%, #75438b 0%, transparent 65%),
+    linear-gradient(135deg, #21102f, #573467, #21102f);
+  color: #f5dcff;
+}
+
+.greeting-preview.theme-green {
+  background:
+    radial-gradient(ellipse at 50% 30%, #287453 0%, transparent 65%),
+    linear-gradient(135deg, #05271e, #14563e, #05271e);
+  color: #e0f4c4;
+}
+
+.preview-decoration {
+  font-size: 28px;
+  letter-spacing: 10px;
+  margin-bottom: 14px;
+}
+
+.preview-eyebrow {
+  letter-spacing: 4px;
+  font-size: 9px;
+  opacity: 0.9;
+}
+
+.greeting-preview h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-top: 18px;
+}
+
+.preview-year {
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  font-size: clamp(55px, 7vw, 85px);
+  letter-spacing: 8px;
+  line-height: 1.15;
+  text-shadow: 0 5px 25px rgba(255, 220, 140, 0.22);
+}
+
+.preview-divider {
+  font-size: 17px;
+  letter-spacing: 8px;
+  margin: 12px 0 17px;
+}
+
+.preview-to {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.preview-message {
+  max-width: 450px;
+  font-family: 'Playfair Display', serif;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.preview-from {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  margin-top: 22px;
+}
+
+.preview-from strong {
+  font-size: 21px;
+  font-style: normal;
+  margin-top: 5px;
+}
+
+.preview-footer {
+  letter-spacing: 3px;
+  font-size: 8px;
+  margin-top: 23px;
+  opacity: 0.85;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .template-art {
+    min-height: 165px;
+  }
+
+  .template-art strong {
+    font-size: 43px;
+  }
+
+  .greeting-preview {
+    min-height: 310px;
+    padding: 25px 18px;
+  }
+
+  .preview-year {
+    font-size: 52px;
+  }
+
+  .preview-decoration {
+    font-size: 20px;
+  }
+}
+
+
+/* =====================================
+   PREMIUM GREETING CARD DESIGN UPGRADE
+===================================== */
+
+.template-card {
+  padding: 12px;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(35, 20, 50, 0.08);
+  transition: all 0.35s ease;
+}
+
+.template-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(35, 20, 50, 0.16);
+}
+
+.template-card.selected {
+  border: 2px solid #c49a55;
+  box-shadow: 0 12px 35px rgba(196, 154, 85, 0.2);
+}
+
+.template-art {
+  min-height: 225px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 10px;
+  border: 1px solid currentColor;
+  outline: 1px solid currentColor;
+  outline-offset: -8px;
+}
+
+.template-art::before {
+  content: "✦";
+  position: absolute;
+  top: 18px;
+  left: 22px;
+  font-size: 22px;
+  opacity: 0.7;
+}
+
+.template-art::after {
+  content: "✧";
+  position: absolute;
+  bottom: 20px;
+  right: 25px;
+  font-size: 27px;
+  opacity: 0.8;
+}
+
+.template-art strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 65px;
+  letter-spacing: 5px;
+  text-shadow: 0 4px 18px rgba(255, 220, 140, 0.25);
+}
+
+.template-sparkle {
+  letter-spacing: 9px;
+  font-size: 24px;
+}
+
+.template-small {
+  letter-spacing: 4px;
+  font-size: 9px;
+}
+
+.template-bottom {
+  letter-spacing: 2px;
+  font-size: 8px;
+}
+
+/* GOLDEN ELEGANCE */
+
+.theme-gold {
+  background:
+    radial-gradient(ellipse at 50% 30%, #63491e 0%, transparent 55%),
+    linear-gradient(135deg, #090909, #302213, #090909);
+  color: #f7d88d;
+}
+
+.theme-gold .template-art {
+  background:
+    radial-gradient(circle at 20% 20%, #d3a84a22, transparent 35%),
+    linear-gradient(135deg, #17120b, #352713, #100d09);
+}
+
+/* MIDNIGHT BLUE */
+
+.theme-blue {
+  background:
+    radial-gradient(circle at 50% 20%, #2873b8 0%, transparent 55%),
+    linear-gradient(135deg, #06132e, #103d73, #06132e);
+  color: #d9efff;
+}
+
+.theme-blue .template-art {
+  background:
+    radial-gradient(circle at 80% 20%, #80caff33, transparent 35%),
+    linear-gradient(135deg, #07142f, #154779, #07142f);
+}
+
+/* ROYAL PURPLE */
+
+.theme-purple {
+  background:
+    radial-gradient(ellipse at 50% 30%, #9a60a8 0%, transparent 55%),
+    linear-gradient(135deg, #1c0b30, #552e6f, #1c0b30);
+  color: #f7dfff;
+}
+
+.theme-purple .template-art {
+  background:
+    radial-gradient(circle at 50% 30%, #dca9ff33, transparent 45%),
+    linear-gradient(135deg, #241035, #633d77, #251033);
+}
+
+/* EMERALD WISHES */
+
+.theme-green {
+  background:
+    radial-gradient(ellipse at 50% 25%, #31875e 0%, transparent 55%),
+    linear-gradient(135deg, #03241c, #12583f, #03241c);
+  color: #e0f5b9;
+}
+
+.theme-green .template-art {
+  background:
+    radial-gradient(circle at 50% 30%, #c4e69b22, transparent 45%),
+    linear-gradient(135deg, #073126, #176248, #073126);
+}
+
+/* =====================================
+   PREMIUM LIVE GREETING CARD
+===================================== */
+
+.greeting-preview {
+  position: relative;
+  isolation: isolate;
+  min-height: 430px;
+  aspect-ratio: 1.414 / 1;
+  padding: 35px 40px;
+  overflow: hidden;
+  border: 1px solid currentColor;
+  outline: 2px solid currentColor;
+  outline-offset: -12px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.greeting-preview::before {
+  content: "✦";
+  position: absolute;
+  top: 25px;
+  left: 27px;
+  font-size: 25px;
+  opacity: 0.75;
+}
+
+.greeting-preview::after {
+  content: "✧";
+  position: absolute;
+  bottom: 25px;
+  right: 27px;
+  font-size: 30px;
+  opacity: 0.75;
+}
+
+.greeting-preview.theme-gold {
+  background:
+    radial-gradient(ellipse at 50% 35%, #71501e 0%, transparent 65%),
+    linear-gradient(135deg, #100d09, #392b19, #100d09);
+  color: #f4d48a;
+}
+
+.greeting-preview.theme-blue {
+  background:
+    radial-gradient(ellipse at 50% 30%, #2468a6 0%, transparent 65%),
+    linear-gradient(135deg, #07142e, #133f70, #07142e);
+  color: #e0f1ff;
+}
+
+.greeting-preview.theme-purple {
+  background:
+    radial-gradient(ellipse at 50% 30%, #75438b 0%, transparent 65%),
+    linear-gradient(135deg, #21102f, #573467, #21102f);
+  color: #f5dcff;
+}
+
+.greeting-preview.theme-green {
+  background:
+    radial-gradient(ellipse at 50% 30%, #287453 0%, transparent 65%),
+    linear-gradient(135deg, #05271e, #14563e, #05271e);
+  color: #e0f4c4;
+}
+
+.preview-decoration {
+  font-size: 28px;
+  letter-spacing: 10px;
+  margin-bottom: 14px;
+}
+
+.preview-eyebrow {
+  letter-spacing: 4px;
+  font-size: 9px;
+  opacity: 0.9;
+}
+
+.greeting-preview h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-top: 18px;
+}
+
+.preview-year {
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  font-size: clamp(55px, 7vw, 85px);
+  letter-spacing: 8px;
+  line-height: 1.15;
+  text-shadow: 0 5px 25px rgba(255, 220, 140, 0.22);
+}
+
+.preview-divider {
+  font-size: 17px;
+  letter-spacing: 8px;
+  margin: 12px 0 17px;
+}
+
+.preview-to {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.preview-message {
+  max-width: 450px;
+  font-family: 'Playfair Display', serif;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.preview-from {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  margin-top: 22px;
+}
+
+.preview-from strong {
+  font-size: 21px;
+  font-style: normal;
+  margin-top: 5px;
+}
+
+.preview-footer {
+  letter-spacing: 3px;
+  font-size: 8px;
+  margin-top: 23px;
+  opacity: 0.85;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .template-art {
+    min-height: 165px;
+  }
+
+  .template-art strong {
+    font-size: 43px;
+  }
+
+  .greeting-preview {
+    min-height: 310px;
+    padding: 25px 18px;
+  }
+
+  .preview-year {
+    font-size: 52px;
+  }
+
+  .preview-decoration {
+    font-size: 20px;
+  }
+}
+
